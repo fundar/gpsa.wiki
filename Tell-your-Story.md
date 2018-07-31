@@ -1,5 +1,3 @@
-## Tell your Story  ##
-
 En esta sección aparecen los testimonios de casos de éxito al rededor del globo. Para ello se vale de una proyección Mollweide la cual es muy exacta en expresar las áreas reales de los países y destaca los que pertenecen al cono sur.
 
 El código que se encarga del funcionamiento del mapa se encuentra en
